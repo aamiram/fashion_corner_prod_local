@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Sparkle Mini Bag",
+    "price": "$38",
+    "description": "Tiny companion for polished looks.",
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Crossbody Mini Bag",
+    "price": "$42",
+    "description": "Small bag with long strap.",
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80"
+  }
+]

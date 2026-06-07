@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+  <h1>Admin Dashboard</h1>
+  <p>Only the owner can see uploaded images and placed orders here.</p>
+
+  <div class="section-block">
+    <h2>Uploaded Images</h2>
+    <ul class="upload-list">
+      {% for upload in uploads %}
+      <li class="upload-card">
+        <h3>{{ upload }}</h3>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="section-block" style="margin-top: 1.5rem;">
+    <h2>Placed Orders</h2>
+    <ul class="order-list">
+      {% for order in orders %}
+      <li class="order-card">
+        <h3>{{ order.name }} - {{ order.product }}</h3>
+        <p><strong>Category:</strong> {{ order.category }}</p>
+        <p><strong>Email:</strong> {{ order.email }}</p>
+        <p>{{ order.message }}</p>
+      </li>
+      {% endfor %}
+      {% if orders|length == 0 %}
+      <li class="order-card">
+        <p>No orders yet. Customer orders will appear here.</p>
+      </li>
+      {% endif %}
+    </ul>
+  </div>
+</section>
+{% endblock %}

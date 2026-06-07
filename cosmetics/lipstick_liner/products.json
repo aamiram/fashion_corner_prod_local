@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Silk Lipstick Rose",
+    "price": "$25",
+    "description": "Creamy finish for a confident look.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Matte Lipstick Pink",
+    "price": "$22",
+    "description": "Velvet color with long-lasting comfort.",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf6b62d1f11?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Lip Liner Nude",
+    "price": "$14",
+    "description": "Define lips with precision liner.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Black Eyeliner Pencil",
+    "price": "$15",
+    "description": "Precision black eyeliner for bold looks.",
+    "image": "https://images.unsplash.com/photo-1508669232496-51c8c95d45d6?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Brown Liquid Liner",
+    "price": "$18",
+    "description": "Smooth liquid liner for defined eyes.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  }
+]

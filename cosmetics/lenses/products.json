@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Brown Contact Lenses",
+    "price": "$35",
+    "description": "Comfortable colored lenses for daily wear.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Gray Contact Lenses",
+    "price": "$35",
+    "description": "Enhance your eyes with gray tones.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Blush Clutch",
+    "price": "$52",
+    "description": "Sleek evening clutch with feminine charm.",
+    "image": "https://images.unsplash.com/photo-1520962918568-713860ff57b8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Gold Evening Clutch",
+    "price": "$58",
+    "description": "Elegant clutch for special events.",
+    "image": "https://images.unsplash.com/photo-1520962918568-713860ff57b8?auto=format&fit=crop&w=800&q=80"
+  }
+]

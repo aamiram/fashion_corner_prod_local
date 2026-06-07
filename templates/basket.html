@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+  <h1>Your Basket</h1>
+  <p>Review the selected items and place your order with confidence.</p>
+
+  {% if cart %}
+  <div class="basket-grid">
+    <div>
+      <ul class="product-list">
+        {% for item in cart %}
+        <li class="product-card basket-card">
+          {% if item.image.startswith('http') %}
+          <img src="{{ item.image }}" alt="{{ item.name }}" />
+          {% else %}
+          <img src="{{ url_for('static', filename='uploads/' + item.image) }}" alt="{{ item.name }}" />
+          {% endif %}
+          <div class="product-content">
+            <h3>{{ item.name }}</h3>
+            <p class="product-price">{{ item.price }}</p>
+            <p class="product-description">{{ item.category }}</p>
+            <a href="{{ url_for('remove_from_cart', index=loop.index0) }}" class="button button-secondary">Remove</a>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <aside class="cart-summary">
+      <h2>Complete Order</h2>
+      <p class="product-description">Enter your details and place the order for all basket items.</p>
+      <form method="post" class="form-grid">
+        <label for="name">Your Name</label>
+        <input type="text" name="name" id="name" placeholder="Full name" />
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="your@email.com" />
+
+        <div>
+          <strong>Total items:</strong> {{ cart|length }}
+        </div>
+        <button type="submit" class="button">Place Order</button>
+      </form>
+    </aside>
+  </div>
+  {% else %}
+  <p class="empty-state">Your basket is empty. Add items from cosmetics or jewelry to start shopping.</p>
+  {% endif %}
+</section>
+{% endblock %}

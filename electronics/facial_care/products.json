@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Facial Hair Remover",
+    "price": "$28",
+    "description": "Removes fine hair with a delicate touch.",
+    "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Facial Steamer",
+    "price": "$45",
+    "description": "Steam care for glowing, refreshed skin.",
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Facial Cleansing Brush",
+    "price": "$32",
+    "description": "Deep cleanse with soft rotating bristles.",
+    "image": "https://images.unsplash.com/photo-1512907700022-31f58a0f7a30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Blackhead Remover Vacuum",
+    "price": "$48",
+    "description": "Gentle suction for clearer pores.",
+    "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "LED Face Mask",
+    "price": "$65",
+    "description": "Light therapy for skin renewal and glow.",
+    "image": "https://images.unsplash.com/photo-1508669232496-51c8c95d45d6?auto=format&fit=crop&w=800&q=80"
+  }
+]

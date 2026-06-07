@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">Only for Her</span>
+    <h1>Feminine beauty and elegant sparkle.</h1>
+    <p>{{ subtitle }}</p>
+    <div class="hero-actions">
+      <a href="{{ url_for('cosmetics') }}" class="button">Cosmetics</a>
+      <a href="{{ url_for('jewelry') }}" class="button button-secondary">Jewelry</a>
+    </div>
+  </div>
+  <div class="hero-image"></div>
+</section>
+
+<section class="section feature-grid">
+  <h2>Shop Favorites</h2>
+  <div class="grid">
+    {% for item in featured %}
+    <article class="card">
+      {% if item.image.startswith('http') %}
+      <div class="card-image" style="background-image: url('{{ item.image }}')"></div>
+      {% else %}
+      <div class="card-image" style="background-image: url('{{ url_for('static', filename='uploads/' + item.image) }}')"></div>
+      {% endif %}
+      <div class="card-body">
+        <h3>{{ item.name }}</h3>
+        <p>{{ item.price }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section feature-grid">
+  <h2>Shop by Category</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="card-body">
+        <h3>Cosmetics</h3>
+        <p>Find lipstick, eyeliner, powder, and serums.</p>
+        <a href="{{ url_for('cosmetics') }}" class="button button-secondary">Shop</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="card-body">
+        <h3>Jewelry</h3>
+        <p>Browse earrings, necklaces, bracelets, and rings.</p>
+        <a href="{{ url_for('jewelry') }}" class="button button-secondary">Shop</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="card-body">
+        <h3>Ladies Electronics</h3>
+        <p>Hair styling tools and beauty devices like dryers, curlers, steamers, and LED masks.</p>
+        <a href="{{ url_for('electronics') }}" class="button button-secondary">Shop</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1520962918568-713860ff57b8?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="card-body">
+        <h3>Ladies Purses</h3>
+        <p>Choose from clutches, totes, satchels, and mini bags.</p>
+        <a href="{{ url_for('purses') }}" class="button button-secondary">Shop</a>
+      </div>
+    </article>
+  </div>
+</section>
+{% endblock %}

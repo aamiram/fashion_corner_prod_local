@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Liquid Foundation Fair",
+    "price": "$30",
+    "description": "Smooth coverage for a flawless base.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Liquid Foundation Medium",
+    "price": "$30",
+    "description": "Full coverage foundation for all skin types.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Powder Foundation",
+    "price": "$26",
+    "description": "Lightweight powder for natural finish.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  }
+]

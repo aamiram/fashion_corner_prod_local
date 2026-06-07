@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Rose Gold Watch",
+    "price": "$85",
+    "description": "Stylish timepiece with feminine design.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Silver Analog Watch",
+    "price": "$75",
+    "description": "Classic watch for elegant occasions.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80"
+  }
+]

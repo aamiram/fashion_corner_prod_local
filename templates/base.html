@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion Studio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">Fashion Studio</div>
+      <nav class="site-nav">
+        <a href="{{ url_for('index') }}">Home</a>
+        <a href="{{ url_for('cosmetics') }}">Cosmetics</a>
+        <a href="{{ url_for('jewelry') }}">Jewelry</a>
+        <a href="{{ url_for('electronics') }}">Electronics</a>
+        <a href="{{ url_for('purses') }}">Purses</a>
+        <a href="{{ url_for('basket') }}">Basket</a>
+        <a href="{{ url_for('shop_info') }}">Shop Info</a>
+        {% if session.get('admin_logged_in') %}
+          <a href="{{ url_for('admin_dashboard') }}" style="color: #ff8fc5; font-weight: 600;">👑 Admin</a>
+          <a href="{{ url_for('admin_logout') }}" style="color: #ff8fc5;">Logout</a>
+        {% else %}
+          <a href="{{ url_for('admin_login') }}" style="color: #f8b8e0;">🔐 Admin</a>
+        {% endif %}
+      </nav>
+    </header>
+
+    <main>
+      {% with messages = get_flashed_messages() %}
+      {% if messages %}
+      <div class="flash-messages">
+        {% for message in messages %}
+        <div class="message">{{ message }}</div>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+      <p>Fashion Studio &ndash; Cosmetic and Jewelry online showcase.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,175 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - Fashion Studio{% endblock %}
+
+{% block content %}
+<style>
+    .admin-header {
+        background: linear-gradient(135deg, var(--bg), var(--surface));
+        padding: 30px 20px;
+        margin-bottom: 30px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .admin-header h1 {
+        color: var(--accent-strong);
+        margin: 0;
+    }
+    
+    .logout-btn {
+        background: rgba(255, 143, 197, 0.2);
+        border: 2px solid var(--accent-strong);
+        color: var(--accent-strong);
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s;
+    }
+    
+    .logout-btn:hover {
+        background: var(--accent-strong);
+        color: white;
+    }
+    
+    .add-product-btn {
+        background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+        color: white;
+        padding: 15px 30px;
+        border-radius: 8px;
+        text-decoration: none;
+        display: inline-block;
+        margin-bottom: 30px;
+        font-weight: 600;
+        transition: all 0.3s;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    
+    .add-product-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 24px rgba(255, 143, 197, 0.4);
+    }
+    
+    .sections-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+    
+    .section-card {
+        background: var(--surface);
+        border-radius: 10px;
+        padding: 20px;
+        border: 2px solid var(--accent);
+    }
+    
+    .section-card h2 {
+        color: var(--accent-strong);
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 20px;
+        text-transform: capitalize;
+    }
+    
+    .subcategory {
+        margin-bottom: 15px;
+        padding: 12px;
+        background: rgba(248, 184, 224, 0.1);
+        border-left: 3px solid var(--accent);
+        border-radius: 4px;
+    }
+    
+    .subcategory-name {
+        color: var(--accent-strong);
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+    
+    .product-count {
+        color: var(--muted);
+        font-size: 13px;
+    }
+    
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    
+    .stat-card {
+        background: var(--surface);
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        border: 2px solid var(--accent);
+    }
+    
+    .stat-number {
+        font-size: 32px;
+        color: var(--accent-strong);
+        font-weight: 700;
+    }
+    
+    .stat-label {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 5px;
+    }
+</style>
+
+<div class="admin-header">
+    <h1>👑 Admin Dashboard</h1>
+    <a href="{{ url_for('admin_logout') }}" class="logout-btn">Logout</a>
+</div>
+
+{% if get_flashed_messages() %}
+    {% for message in get_flashed_messages() %}
+        <div class="alert alert-success">{{ message }}</div>
+    {% endfor %}
+{% endif %}
+
+<a href="{{ url_for('admin_add_product') }}" class="add-product-btn">+ Add New Product</a>
+
+<h2 style="color: var(--accent); margin-bottom: 20px;">📊 Product Overview</h2>
+
+<div class="stats">
+    {% for section in sections %}
+        <div class="stat-card">
+            <div class="stat-number">
+                {% set count = 0 %}
+                {% for subcategory in categories[section] %}
+                    {% set count = count + categories[section][subcategory]|length %}
+                {% endfor %}
+                {{ count }}
+            </div>
+            <div class="stat-label">{{ section|capitalize }}</div>
+        </div>
+    {% endfor %}
+</div>
+
+<h2 style="color: var(--accent); margin-bottom: 20px;">📦 Products by Category</h2>
+
+<div class="sections-container">
+    {% for section in sections %}
+        <div class="section-card">
+            <h2>{{ section|capitalize }}</h2>
+            {% for subcategory in categories[section] %}
+                <div class="subcategory">
+                    <div class="subcategory-name">{{ subcategory }}</div>
+                    <div class="product-count">
+                        {{ categories[section][subcategory]|length }} products
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

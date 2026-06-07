@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Traditional Gold Bindi",
+    "price": "$12",
+    "description": "Classic bindi for special occasions.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Decorative Bindi Set",
+    "price": "$18",
+    "description": "Variety pack of beautiful bindis.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  }
+]

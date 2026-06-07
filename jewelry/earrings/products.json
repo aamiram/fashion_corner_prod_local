@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Pearl Drop Earrings",
+    "price": "$60",
+    "description": "Soft luminous pearls for every occasion.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Diamond Stud Earrings",
+    "price": "$70",
+    "description": "Sparkling studs for timeless beauty.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+  }
+]

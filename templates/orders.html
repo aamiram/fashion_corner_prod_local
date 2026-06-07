@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+  <h1>Place an Order</h1>
+  <p>Select your favorite cosmetics or jewelry item and submit your order online.</p>
+  <form action="{{ url_for('orders_page') }}" method="post" class="form-grid">
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" placeholder="Full name" />
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" placeholder="email@example.com" />
+
+    <label for="category">Category</label>
+    <select name="category" id="category">
+      <option value="cosmetics">Cosmetics</option>
+      <option value="jewelry">Jewelry</option>
+    </select>
+
+    <label for="product">Product</label>
+    <select name="product" id="product">
+      {% for item in products.cosmetics %}
+      <option value="{{ item.name }}">Cosmetics: {{ item.name }}</option>
+      {% endfor %}
+      {% for item in products.jewelry %}
+      <option value="{{ item.name }}">Jewelry: {{ item.name }}</option>
+      {% endfor %}
+    </select>
+
+    <label for="message">Special Request</label>
+    <textarea name="message" id="message" placeholder="Any note for the owner..."></textarea>
+
+    <button type="submit" class="button">Submit Order</button>
+  </form>
+</section>
+{% endblock %}
+//adding the comment for the orders.html file
+

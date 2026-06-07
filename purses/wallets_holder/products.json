@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Rose Gold Wallet",
+    "price": "$42",
+    "description": "Compact wallet with card holders.",
+    "image": "https://images.unsplash.com/photo-1520962918568-713860ff57b8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Multi-Slot Wallet",
+    "price": "$48",
+    "description": "Organized storage with multiple compartments.",
+    "image": "https://images.unsplash.com/photo-1520962918568-713860ff57b8?auto=format&fit=crop&w=800&q=80"
+  }
+]

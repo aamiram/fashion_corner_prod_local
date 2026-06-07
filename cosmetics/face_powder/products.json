@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Setting Powder Translucent",
+    "price": "$28",
+    "description": "Lock makeup for all-day wear.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Loose Powder Glow",
+    "price": "$25",
+    "description": "Shimmering powder for radiant finish.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  }
+]

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+  <div class="section-header">
+    <div>
+      <h1>Ladies Electronics</h1>
+      <p>Hair styling and facial care electronics tailored for women.</p>
+    </div>
+  </div>
+
+  <nav class="subcategory-nav">
+    {% for category in categories %}
+    <a href="{{ url_for('electronics', subcategory=category) }}" class="sub-link {% if category == current %}active{% endif %}">{{ category }}</a>
+    {% endfor %}
+  </nav>
+
+  <ul class="product-list">
+    {% for item in items %}
+    <li class="product-card">
+      {% if item.image.startswith('http') %}
+      <img src="{{ item.image }}" alt="{{ item.name }}" />
+      {% else %}
+      <img src="{{ url_for('static', filename='uploads/' + item.image) }}" alt="{{ item.name }}" />
+      {% endif %}
+      <div class="product-content">
+        <h3>{{ item.name }}</h3>
+        <p class="product-description">{{ item.description }}</p>
+        <p class="product-price">{{ item.price }}</p>
+        <form action="{{ url_for('add_to_cart') }}" method="post">
+          <input type="hidden" name="name" value="{{ item.name }}" />
+          <input type="hidden" name="price" value="{{ item.price }}" />
+          <input type="hidden" name="image" value="{{ item.image }}" />
+          <input type="hidden" name="category" value="Electronics" />
+          <button type="submit" class="button button-small">Add to Basket</button>
+        </form>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

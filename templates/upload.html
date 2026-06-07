@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+  <h1>Owner Upload</h1>
+  <p>Use this page to add new cosmetics or jewelry images to the Fashion Studio showcase.</p>
+  <form action="{{ url_for('upload') }}" method="post" enctype="multipart/form-data" class="form-grid">
+    <label for="category">Category</label>
+    <select name="category" id="category">
+      <option value="cosmetics">Cosmetics</option>
+      <option value="jewelry">Jewelry</option>
+    </select>
+
+    <label for="title">Product Title</label>
+    <input type="text" name="title" id="title" placeholder="Enter product title" />
+
+    <label for="price">Price</label>
+    <input type="text" name="price" id="price" placeholder="$45" />
+
+    <label for="image">Upload Image</label>
+    <input type="file" name="image" id="image" accept="image/*" />
+
+    <button type="submit" class="button">Upload Product</button>
+  </form>
+</section>
+{% endblock %}

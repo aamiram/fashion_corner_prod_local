@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Hair Straightener",
+    "price": "$55",
+    "description": "Sleek ceramic plates for polished locks.",
+    "image": "https://images.unsplash.com/photo-1512907700022-31f58a0f7a30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Hair Dryer",
+    "price": "$48",
+    "description": "Fast drying with soft styling airflow.",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Hair Curler",
+    "price": "$42",
+    "description": "Create waves and curls with smooth heat.",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Hair Crimper",
+    "price": "$40",
+    "description": "Add volume and texture with gentle crimping.",
+    "image": "https://images.unsplash.com/photo-1512907700022-31f58a0f7a30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Hot Air Brush",
+    "price": "$50",
+    "description": "Dry and style in one easy step.",
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Hair Volumizer",
+    "price": "$52",
+    "description": "Boost volume for fuller, softer hair.",
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80"
+  }
+]

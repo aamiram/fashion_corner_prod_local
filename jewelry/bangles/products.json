@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Gold Bangle Set",
+    "price": "$48",
+    "description": "Traditional style with modern finish.",
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "name": "Marble Bangles",
+    "price": "$52",
+    "description": "Elegant bangles with stone inlay.",
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80"
+  }
+]
