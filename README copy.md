@@ -33,3 +33,4 @@ This project includes:
 
 - Uploaded images are saved to `static/uploads` locally for development.
 - The `admin` page is designed for the owner to review orders and uploads.
+#adding the line for comment in git
