@@ -1,0 +1,41 @@
+Docker container run information for Fashion Studio app
+
+Project folder:
+C:\Users\lenovo\Desktop\fashion_prod_org\fashion_corner_prod_org
+
+Files created:
+- Dockerfile
+- .dockerignore
+- docker-compose.yml
+- info.txt
+
+Build and run commands:
+
+1) Run from project folder:
+   cd C:\Users\lenovo\Desktop\fashion_prod_org\fashion_corner_prod_org
+   docker compose up --build
+
+2) Run detached (background):
+   docker compose up --build -d
+
+3) Stop the container:
+   docker compose down
+
+Alternate from parent folder:
+   docker compose -f fashion_corner_prod_org/docker-compose.yml up --build
+
+How it works:
+- Dockerfile uses python:3.11-slim as base.
+- It copies requirements.txt and installs Flask and Werkzeug.
+- It copies the app source into /app and creates /app/static/uploads.
+- The container runs the Flask app with: python app.py
+- Flask listens on 0.0.0.0:5000 inside the container.
+- docker-compose maps the container port 5000 to host port 5000.
+
+Access the app in browser:
+http://localhost:5000
+
+Notes:
+- The compose file mounts ./static/uploads to /app/static/uploads so uploaded files persist.
+- If Docker returns "no configuration file provided", make sure you are in the correct folder.
+- If Docker cannot connect, ensure Docker Desktop is running and the Docker daemon is available.
