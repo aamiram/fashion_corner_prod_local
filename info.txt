@@ -39,3 +39,22 @@ Notes:
 - The compose file mounts ./static/uploads to /app/static/uploads so uploaded files persist.
 - If Docker returns "no configuration file provided", make sure you are in the correct folder.
 - If Docker cannot connect, ensure Docker Desktop is running and the Docker daemon is available.
+
+Build steps:
+1) Open PowerShell in the project folder:
+   cd C:\Users\lenovo\Desktop\fashion_prod_org\fashion_corner_prod_org
+2) Build the image:
+   docker build -t fashion-studio .
+3) Verify the image was created:
+   docker images | findstr fashion-studio
+
+Run commands:
+- Using docker compose (recommended):
+   docker compose up --build
+
+- Using plain docker run:
+   docker run --rm -p 5000:5000 -v %CD%/static/uploads:/app/static/uploads fashion-studio
+
+Troubleshooting:
+- If you use the plain docker run command, the image name must match the tag from the build step.
+- If the app does not appear, check Docker Desktop is running and visit http://localhost:5000.
